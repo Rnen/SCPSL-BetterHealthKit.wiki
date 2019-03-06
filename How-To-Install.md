@@ -7,4 +7,4 @@ ServerMod is a server side plugin system with a bunch of additional configuratio
 
 1. Grab newest `.dll` file of BetterHealthKit: [Latest Release](https://github.com/Rnen/BetterHealthKit/releases/latest)
 2. Navigate to your **SCP Secret Lab Server** folder.
-3. Drag `BetterHealthKit.dll` into the `YourServerFolder\sm_plugins` folder
+3. Drag `BetterHealthKit.dll` into the `sm_plugins` folder at your server install location

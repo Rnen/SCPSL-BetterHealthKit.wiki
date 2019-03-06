@@ -1,7 +1,6 @@
 # Wiki Navigation
 * ### [Home][home]
 * ### [How to install][install]
-* ### [Commands][commands]
 * ### [Server Configs][configs]
 
 [home]: https://github.com/Rnen/BetterHealthKit/wiki

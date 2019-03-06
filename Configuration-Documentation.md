@@ -5,6 +5,7 @@
 ### General Settings
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
+BHK_ENABLED | Boolean | True | For enabling/disabling the plugin
 BHK_HEAL_INTERVAL | Float | 2f | The interval rate of healing (in seconds)
 BHK_HEAL_AMOUNT | Integer | 3 | The amount of health gained per interval
 BHK_KIT_HEAL_AMOUNT| Integer | -1 | The total amount of health gained per kit. `-1` makes it default to standard healthkit amount

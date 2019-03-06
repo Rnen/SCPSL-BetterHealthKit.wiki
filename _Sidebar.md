@@ -1,11 +1,10 @@
 # Wiki Navigation
 * ### [Home][home]
-* ### **How to install**
-  * [Manual Install][install]
+* ### [How to install][install]
 * ### [Commands][regularcommands]
 * ### [Server Configs][configs]
 
-[home]: https://github.com/Rnen/AdminToolbox/wiki
+[home]: https://github.com/Rnen/BetterHealthKit/wiki
 [install]: https://github.com/Rnen/AdminToolbox/wiki/How-To-Install
 [commands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation
 [regularcommands]: https://github.com/Rnen/AdminToolbox/wiki/Command-Documentation#administration-commands--gameplay-commands
